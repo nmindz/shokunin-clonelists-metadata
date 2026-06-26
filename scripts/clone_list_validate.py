@@ -90,7 +90,7 @@ def add_comment(
 
     try:
         comment_post = requests.post(
-            f'https://api.github.com/repos/unexpectedpanda/retool-clonelists-metadata/pulls/{pr_number}/comments',
+            f'https://api.github.com/repos/nmindz/shokunin-clonelists-metadata/pulls/{pr_number}/comments',
             headers=headers,
             json=data,
         )
@@ -219,7 +219,7 @@ def get_comments(
 
     try:
         comments = requests.get(
-            f'https://api.github.com/repos/unexpectedpanda/retool-clonelists-metadata/pulls/{pr_number}/comments',
+            f'https://api.github.com/repos/nmindz/shokunin-clonelists-metadata/pulls/{pr_number}/comments',
             headers=headers,
             json=data,
         )
@@ -526,7 +526,7 @@ def main() -> None:
                     validation_comment: str = (
                         '### :gear: Automated review comment\n\n'
                         f'Line {line_number} doesn\'t follow the '
-                        '[clone list schema](https://raw.githubusercontent.com/unexpectedpanda/retool-clonelists-metadata/refs/heads/main/scripts/clone-list-schema.json).'
+                        '[clone list schema](https://raw.githubusercontent.com/nmindz/shokunin-clonelists-metadata/refs/heads/main/scripts/clone-list-schema.json).'
                         '\n\nHere\'s the comment from that part of the schema:\n\n'
                         f'> {error["comment"].replace('\n\n', '\n>\n>')}'
                         '\n\nHere\'s the validation error:\n\n'

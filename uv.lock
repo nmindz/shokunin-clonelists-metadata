@@ -338,7 +338,7 @@ wheels = [
 ]
 
 [[package]]
-name = "retool-clone-list-metadata-helper"
+name = "shokunin-clone-list-metadata-helper"
 version = "1.1"
 source = { virtual = "." }
 dependencies = [

@@ -49,7 +49,7 @@ def update_mia(download_location: str) -> None:
         # Set up the system MIAs
         system_mias: dict[str, list[dict[str, str]]] = {}
 
-        # Get Markdown into a format that's useful for Retool
+        # Get Markdown into a format that's useful for Shokunin
         md_files = glob.glob(f'{local_path}/*.md')
 
         # Get DAT file tags to remove

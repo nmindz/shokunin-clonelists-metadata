@@ -23,12 +23,12 @@ def update_ra(download_location: str) -> None:
         download_location (str): The location of the RetroAchievements DAT files.
 
     Raises:
-        ExitRetool: Silently exit if run from the GUI, so UI elements can re-enable.
+        ExitShokunin: Silently exit if run from the GUI, so UI elements can re-enable.
 
     Returns:
         int: How many successful downloads there were.
     """
-    # Download all RetroAchievements details, and get them into a format that Retool
+    # Download all RetroAchievements details, and get them into a format that Shokunin
     # understands
     local_file: str = str(pathlib.Path('retroachievements').joinpath('ra.zip'))
     local_path: str = f'{pathlib.Path(local_file).parent}'

@@ -16,7 +16,7 @@ jobs:
       - name: Checkout current repo
         uses: actions/checkout@v6
         with:
-          path: retool-clonelists-metadata
+          path: shokunin-clonelists-metadata
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -27,11 +27,11 @@ jobs:
           architecture: 'x64'
       - name: Get MIA updates
         run: |
-          cd retool-clonelists-metadata
+          cd shokunin-clonelists-metadata
           python3 scripts/get_mia.py ${{secrets.MIA_URL}}
       - name: Push commit
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Updated MIA files
-          repository: retool-clonelists-metadata
+          repository: shokunin-clonelists-metadata
 

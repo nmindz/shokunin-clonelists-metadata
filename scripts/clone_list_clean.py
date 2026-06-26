@@ -66,7 +66,7 @@ def main() -> None:
                     '%Y-%m-%d %H:%M:%S'
                 )
 
-            # Set minimum version of Retool required for a clone list, baseline = 2.4.0
+            # Set minimum version of Shokunin required for a clone list, baseline = 2.4.0
             if 'minimumVersion' in clonelist['description']:
                 if clonelist['description']['minimumVersion'] < '2.4.0':
                     clonelist['description']['minimumVersion'] = '2.4.0'

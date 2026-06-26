@@ -41,7 +41,7 @@ class TitleData:
             files (list[dict[str, str]], optional): The files in the title. Defaults to
                 `None`.
 
-            unrecognized_children (list[str]): Child elements not recognized by Retool.
+            unrecognized_children (list[str]): Child elements not recognized by Shokunin.
                 Defaults to `None`.
         """
         self.name: str = name

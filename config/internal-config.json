@@ -4,15 +4,15 @@
 			"internal-config.json"
 		],
 		"comments": [
-			"These are defaults that Retool requires, don't modify this file.",
+			"These are defaults that Shokunin requires, don't modify this file.",
 			"Check user-config.yaml for user-editable settings."
 		],
 		"lastUpdated": "14 March 2026",
 		"minimumVersion": "2.4.0"
 	},
 
-	"cloneListMetadataUrl": "https://raw.githubusercontent.com/unexpectedpanda/retool-clonelists-metadata/main",
-	"programUrl": "https://raw.githubusercontent.com/unexpectedpanda/retool/main",
+	"cloneListMetadataUrl": "https://raw.githubusercontent.com/nmindz/shokunin-clonelists-metadata/main",
+	"programUrl": "https://raw.githubusercontent.com/nmindz/shokunin/main",
 
 	"userConfig": "config/user-config.yaml",
 

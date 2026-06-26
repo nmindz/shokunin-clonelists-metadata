@@ -1,32 +1,32 @@
-> [!IMPORTANT]
-> Retool is no longer maintained. [Read the thread](https://github.com/unexpectedpanda/retool/issues/337)
-for more information on what this means.
+# shokunin clone lists & metadata
 
-This is the repository for [Retool's](https://unexpectedpanda.github.io/retool/) clone
-lists and metadata files. It also hosts `config/internal-config.json`.
+This repository hosts the clone lists, metadata, MIA, and RetroAchievements data
+files consumed by [shokunin](https://github.com/nmindz/shokunin), along with
+`config/internal-config.json`. shokunin reads these files to group title variants,
+resolve languages and local names, and perform One Game, One ROM (1G1R) filtering of
+Redump and No-Intro DAT files.
 
 ## Contributions
 
 ### Clone lists
 
-Contributions are welcome. Before submitting a pull request, make sure to read
-[how clone lists work and should be structured](https://unexpectedpanda.github.io/retool/contribute-clone-lists/).
-[Guidelines for pull requests](https://unexpectedpanda.github.io/retool/contribute-clone-lists-pull-request/)
-can be found in the same section.
+Contributions are welcome. Before submitting a pull request, read the clone list
+specification in [`scripts/clone-list-schema.json`](scripts/clone-list-schema.json),
+which documents every key and how it affects filtering.
 
 ### MIA and RetroAchievements files
 
-MIA and RetroAchievements files are pulled from external servers on a weekly basis, and
-should not be manually updated. If the sources stop updating, then so will these files.
+MIA and RetroAchievements files are pulled from external servers on a weekly basis and
+should not be manually updated. If the upstream sources stop updating, so will these
+files.
 
 ### Metadata files
 
-Metadata files are auto-generated from the Redump and No-Intro databases, and shouldn't
-be manually updated. The metadata is regenerated whenever I have time to refresh it.
+Metadata files are auto-generated from the Redump and No-Intro databases and shouldn't
+be manually updated. The metadata is regenerated periodically.
 
-If there's an error in the metadata and you're sure that the metadata in this
-repository isn't just out of date, don't submit a PR. Instead, report the issue
-upstream to the relevant group:
+If there's an error in the metadata and you're certain it isn't simply out of date,
+don't submit a PR. Instead, report the issue to the relevant group:
 
 #### No-Intro
 
@@ -34,13 +34,13 @@ upstream to the relevant group:
 
 1. Select the system the title is on.
 
-1. Do a search for the archive name of the title with the issue.
+1. Search for the archive name of the title with the issue.
 
 1. Click on the title's name to open its page.
 
-1. Click **New ticket**, fill out the form, and then submit it.
+1. Click **New ticket**, fill out the form, and submit it.
 
 #### Redump
 
-Go to Redump's [**Fixes & additions** forum](http://forum.redump.org/forum/15/fixes-additions/),
+Go to Redump's [**Fixes & additions** forum](http://forum.redump.org/forum/15/fixes-additions/)
 and request the issue be fixed.

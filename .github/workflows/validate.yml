@@ -21,7 +21,7 @@ jobs:
     - name: Checkout clone lists repo
       uses: actions/checkout@v4
       with:
-        path: retool-clonelists-metadata
+        path: shokunin-clonelists-metadata
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
@@ -45,4 +45,4 @@ jobs:
         COMMIT_ID: ${{ github.event.pull_request.head.sha || github.sha }}
         CLONELISTS_PAT: ${{secrets.CLONELISTS_PAT}}
       run: |
-        hatch run python3 -u retool-clonelists-metadata/scripts/clone_list_validate.py
+        hatch run python3 -u shokunin-clonelists-metadata/scripts/clone_list_validate.py
